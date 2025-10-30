@@ -7,7 +7,7 @@
 header {
   position: fixed;
   width: 100%;
-  z-index: 99;
+  z-index: 98;
 }
 .navbar {
   display: flex;
